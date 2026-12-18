@@ -4,9 +4,17 @@
 
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-blue)](#quality-checks) [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-Executable experiments accompanying *AI Writes the Code. Who Understands the System?* by Ovidiu Dumitru. The article URL will be added when published.
+Executable experiments accompanying [**AI Writes the Code. Who Understands the System?**](https://medium.com/@tmucb.all/ai-writes-the-code-who-understands-the-system-e4fa79d87ef0) by Ovidiu Dumitru, published on Medium.
+
+[![Read the article on Medium](https://img.shields.io/badge/Medium-Read%20the%20article-12100E?logo=medium&logoColor=white)](https://medium.com/@tmucb.all/ai-writes-the-code-who-understands-the-system-e4fa79d87ef0)
 
 Comprehension debt is the gap between what a system does and what its maintainers can reliably explain, predict and change. This project shows how locally correct code can violate system-level guarantees. The unsafe examples are deliberately constructed educational examples, not evidence that any particular LLM produced them.
+
+## Companion article
+
+[**AI Writes the Code. Who Understands the System?**](https://medium.com/@tmucb.all/ai-writes-the-code-who-understands-the-system-e4fa79d87ef0) — Ovidiu Dumitru, Medium.
+
+The article introduces comprehension debt and examines why passing tests alone cannot establish architectural understanding, business invariants, or operational readiness. This repository turns those ideas into executable experiments and practical engineering review tools.
 
 ## Quick start
 
