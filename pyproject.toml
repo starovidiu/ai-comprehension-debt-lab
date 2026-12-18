@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ai-comprehension-debt-lab"
+version = "0.1.0"
+description = "Executable experiments in engineering understanding and ownership"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+[project.scripts]
+cdl = "comprehension_debt.cli:main"
+[tool.setuptools.packages.find]
+include = ["comprehension_debt*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
